@@ -317,9 +317,12 @@ Run the application:
 
 | Member | Role &amp; Contributions |
 | :--- | :--- |
-| **Basmala** | Flutter mobile/web application UI &amp; UX (`flowra_care`), screens, theme, leaf illustrations, and `DiseaseDatabase` |
-| **Menna** | FastAPI backend (`back/main.py`), AI model integration, and Flutter-to-FastAPI service integration (`PlantDiagnosisService`) |
-| **Ruwad Project Team** | Dataset preparation, model training &amp; evaluation, and project coordination |
+| **Basmala Mohamed** | Flutter mobile/web application UI &amp; UX (`flowra_care`), screens, theme, leaf illustrations, and `DiseaseDatabase` |
+| **Menna Allah Ahmed** | FastAPI backend (`back/main.py`), AI model integration, and Flutter-to-FastAPI service integration (`PlantDiagnosisService`) |
+| **Tasneem Abdulrahman** | Team Member |
+| **Sarah Hassan** | Team Member |
+| **Basma Hassan** | Team Member |
+| **Heba Allah Mohamed** | Team Member |
 
 ---
 
