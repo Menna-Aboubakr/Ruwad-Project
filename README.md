@@ -315,14 +315,14 @@ Run the application:
 
 ## Team Members and Contributions
 
-| Member | Role &amp; Contributions |
-| :--- | :--- |
-| **Basmala Mohamed** | Flutter mobile/web application UI &amp; UX (`flowra_care`), screens, theme, leaf illustrations, and `DiseaseDatabase` |
-| **Menna Allah Ahmed** | FastAPI backend (`back/main.py`), AI model integration, and Flutter-to-FastAPI service integration (`PlantDiagnosisService`) |
-| **Tasneem Abdulrahman** | Team Member |
-| **Sarah Hassan** | Team Member |
-| **Basma Hassan** | Team Member |
-| **Heba Allah Mohamed** | Team Member |
+| Member | 
+| :--- | 
+| **Basmala Mohamed** | 
+| **Menna Allah Ahmed** | 
+| **Tasneem Abdulrahman** | 
+| **Sarah Hassan** | 
+| **Basma Hassan** | 
+| **Heba Allah Mohamed** | 
 
 ---
 
